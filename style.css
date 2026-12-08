@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(115deg, #fff0f0 0%, #f9f0f3 48%, #edf5fc 100%);
+  font-size: 14px;
+}
+
+.topbar {
+  min-height: 64px;
+  padding: 30px 2.2%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-bottom: 1px solid #eee8eb;
+  box-shadow: 0 2px 8px rgba(40, 35, 45, 0.04);
+}
+
+.logo {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  padding: 10px 15px;
+  color: white;
+  background: rgb(173, 38, 38);
+  border-radius: 7px;
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.movie-name {
+  margin-right: auto;
+  color: #171b27;
+  font-size: 25px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.navigation a {
+  color: #3d4351;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navigation a.selected {
+  color: red;
+}
+
+
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 10px;
+  white-space: nowrap;
+  font-size: 15px;
+}
+
+.avatar {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  color: white;
+  background: red;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.page {
+  width: min(100% - 42px, 1440px);
+  margin: 0 auto;
+  padding: 24px 0 32px;
+}
+
+.top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.5fr) minmax(270px, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+
+
+.main-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #191919;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(25, 25, 35, 0.18);
+}
+
+
+.quick-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 9px;
+}
+
+.tag {
+  padding: 10px 9px;
+  color: #555d6e;
+  background: #e9edf4;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.tag.red {
+  color: #fff;
+  background: red;
+}
+
+.sidebar {
+  display: grid;
+  gap: 18px;
+}
+
+.panel {
+  padding: 17px 16px;
+  background: white;
+  border: 1px solid #ececf0;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(43, 38, 52, 0.055);
+}
+
+.soundtrack h2 {
+  margin: 0 0 12px;
+  color: red;
+  text-align: center;
+  font-size: 16px;
+}
+
+.soundtrack audio {
+  width: 100%;
+  height: 40px;
+}
+
+.track-credit {
+  margin: 11px 0 0;
+  color: #7b8190;
+  font-size: 10px;
+  font-style: italic;
+  text-align: center;
+}
+
+.playlist h3 {
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+.playlist ol {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.playlist li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 8px;
+  background: #f7f8fa;
+  border: 1px solid #f0f1f4;
+  border-radius: 6px;
+  font-size: 10px;
+}
+
+.playlist li.active {
+  color: #a91e29;
+  background: #fff1f1;
+  border-color: #f3d5d7;
+}
+
+.playlist li span {
+  color: #858b99;
+  font-weight: 700;
+}
+
+.playlist li.active span {
+  color: red;
+}
+
+.playlist li b {
+  flex: 1;
+  overflow: hidden;
+  font-size: 15px;
+}
+
+.movie-detail {
+  margin-top: 15px;
+}
+
+.movie-detail h1 {
+  margin: 0 0 10px;
+  color: rgb(180, 44, 44);
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: bold;
+}
+
+.movie-detail p {
+  max-width: 1150px;
+  margin: 0;
+  color: #414756;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.scenes {
+  margin-top: 27px;
+}
+
+.scenes h2 {
+  margin: 0 0 13px;
+  font-size: 15px;
+}
+
+
+.scene-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+.scene-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e7e8ed;
+  border-radius: 7px;
+  box-shadow: 0 3px 10px rgba(35, 38, 50, 0.07);
+}
+
+.scene-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #e8e8e8;
+}
+
+.scene-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.scene-card figcaption {
+  min-height: 44px;
+  padding: 10px;
+  color: #737987;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.scene-card figcaption strong {
+  color: #414654;
+}

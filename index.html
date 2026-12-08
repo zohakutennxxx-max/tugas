@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>nonton yuk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#"><span>nonton yuk</span></a>
+    <a class="movie-name" href="#">Hacksaw Ridge</a>
+    <nav class="navigation" aria-label="Navigasi utama">
+      <a class="selected" href="#">Beranda</a>
+      <a href="#trailer">Search</a>
+      <a href="#detail">Kategori</a>
+      <a href="#adegan">Favorit</a>
+      <a href="#adegan">Trending</a>
+      <a href="#soundtrack">Daftar Saya</a>
+    </nav>
+    <div class="user"><span class="avatar">S</span><b>Samson</b></div>
+  </header>
+
+  <main class="page">
+    <section class="top-grid" id="trailer">
+      <div class="main-video">
+        <video controls preload="metadata" poster="assets/cover.jpg">
+            <source src="assets/vid1.mp4" type="video/mp4">
+        </video>
+        <div class="quick-tags">
+          <span class="tag red">Drama / Romance</span><span class="tag">2016</span>
+          <span class="tag">PG-13</span><span class="tag">2j 19m</span><span class="tag">Sub Indo</span>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <section class="panel soundtrack">
+          <h2>Soundtrack Resmi</h2>
+          <audio controls preload="metadata" aria-label="Soundtrack resmi">
+            <source src="assets/audio1.mp3" type="audio/mpeg"> 
+          </audio>
+          <p class="track-credit">"Okinawa" battlefield</p>
+        </section>
+        <section class="panel playlist" id="soundtrack">
+          <h3>Daftar Lagu Soundtrack</h3>
+          <ol>
+            <li class="active"><span>1</span><b>A calling</b>02:42</li>
+            <li><span>2</span><b>climbing for a kids</b>03:47</li>
+            <li><span>3</span><b>i could have killed him</b>02:20</li>
+            <li><span>4</span><b>pretty corny</b>01:44</li>
+          </ol>
+        </section>
+      </aside>
+    </section>
+
+    <section class="movie-detail" id="detail">
+      <h1>Trailer Resmi: Hacksaw Ridge</h1>
+      <p><strong>Hacksaw Ridge</strong> mengisahkan perjalanan nyata Desmond T Doss, seorang tentara Amerika yang bertugas sebagai paramedis selama Perang Dunia II, khususnya di Pertempuran Okinawa. Dengan keyakinan agama yang mendalam, Doss menolak untuk mengambil nyawa orang lain, termasuk di medan perang.</p>
+    </section>
+
+   <section class="scenes" id="adegan">
+  <h2>Cuplikan Adegan Film</h2>
+
+  <div class="scene-grid">
+    <figure class="scene-card">
+      <div class="scene-image">
+        <img src="assets/foto1.jpg" alt="Pamitan sebelum perang">
+      </div>
+      <figcaption>
+        <strong>Preview 1:</strong> Penyelamatan rekan seperjuangan
+      </figcaption>
+    </figure>
+
+    <figure class="scene-card">
+      <div class="scene-image">
+        <img src="assets/foto2.webp" alt="Penyelamatan rekan seperjuangan">
+      </div>
+      <figcaption>
+        <strong>Preview 2:</strong> pamitan sebelum perang
+      </figcaption>
+    </figure>
+
+    <figure class="scene-card">
+      <div class="scene-image">
+        <img src="assets/foto.webp" alt="Tentara Doss mendoakan rekannya">
+      </div>
+      <figcaption>
+        <strong>Preview 3:</strong> menunggu tentara Doss mendoakan mereka
+      </figcaption>
+    </figure>
+  </div>
+</section>
+  </main>
+</body>
+</html>
